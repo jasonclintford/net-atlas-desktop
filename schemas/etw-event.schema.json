@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Net Atlas ETW Event",
+  "type": "object",
+  "required": [
+    "type",
+    "ts"
+  ],
+  "properties": {
+    "type": {
+      "type": "string",
+      "enum": [
+        "dns_query",
+        "dns_response",
+        "tcp_connect",
+        "tcp_accept",
+        "udp_event",
+        "process_start",
+        "process_end"
+      ]
+    },
+    "ts": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "pid": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "processName": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "localAddress": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "localPort": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "remoteAddress": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "remotePort": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "protocol": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "tcp",
+        "udp",
+        null
+      ]
+    },
+    "direction": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "enum": [
+        "outbound",
+        "inbound",
+        null
+      ]
+    },
+    "queryName": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "queryType": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "answers": {
+      "type": [
+        "array",
+        "null"
+      ],
+      "items": {
+        "type": "object",
+        "properties": {
+          "ip": {
+            "type": "string"
+          },
+          "ttl": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "ip"
+        ],
+        "additionalProperties": true
+      }
+    },
+    "status": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "error": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "raw": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

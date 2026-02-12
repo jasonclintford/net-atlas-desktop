@@ -1,0 +1,36 @@
+{
+  "collectedAt": "2026-02-12T12:00:00Z",
+  "host": {
+    "computerName": "DESKTOP-EXAMPLE",
+    "os": "Windows 11",
+    "timeZone": "Europe/London"
+  },
+  "processes": [
+    {
+      "pid": 1234,
+      "name": "ExampleGame.exe",
+      "path": "C:\\\\Games\\\\ExampleGame\\\\ExampleGame.exe",
+      "commandLine": "\"C:\\\\Games\\\\ExampleGame\\\\ExampleGame.exe\""
+    }
+  ],
+  "connections": [
+    {
+      "protocol": "tcp",
+      "pid": 1234,
+      "localAddress": "192.168.1.10",
+      "localPort": 51324,
+      "remoteAddress": "34.160.12.34",
+      "remotePort": 443,
+      "state": "Established"
+    },
+    {
+      "protocol": "udp",
+      "pid": 1234,
+      "localAddress": "0.0.0.0",
+      "localPort": 3074,
+      "remoteAddress": null,
+      "remotePort": null,
+      "state": null
+    }
+  ]
+}

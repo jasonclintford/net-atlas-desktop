@@ -1,0 +1,22 @@
+node_modules/
+dist/
+out/
+build/
+release/
+
+# Local enrichment databases
+/data/*.mmdb
+/data/*.mmdb.gz
+/data/*.csv
+/data/*.dat
+!/data/.gitkeep
+
+# Archives/backups
+*.zip
+*.7z
+
+.DS_Store
+*.log
+
+collector-etw/**/bin/
+collector-etw/**/obj/
